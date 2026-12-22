@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="Most used languages: TypeScript, Java, Python, C#, HTML, CSS, Other" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
-<title>Most used languages: TypeScript, Java, Python, C#, HTML, CSS, Other</title><style>.f{opacity:0;animation:f .7s ease-out forwards}@keyframes f{to{opacity:1}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="Most used languages: TypeScript, Java, Python, CSS, C#, HTML, Other" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Most used languages: TypeScript, Java, Python, CSS, C#, HTML, Other</title><style>.f{opacity:0;animation:f .7s ease-out forwards}@keyframes f{to{opacity:1}}</style>
 <defs><clipPath id="bar"><rect x="30" y="52" height="10" rx="5" width="0"><animate attributeName="width" from="0" to="780" dur="1.2s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/></rect></clipPath></defs>
 <rect x="0.5" y="0.5" width="839" height="149" rx="14" fill="none" stroke="#d0d7de"/>
 <text x="30" y="34" font-size="13" font-weight="600" letter-spacing="1.5" fill="#1f2328">LANGUAGES</text>
 <text x="810" y="34" text-anchor="end" font-size="12" fill="#656d76">across public repositories</text>
 <rect x="30" y="52" width="780" height="10" rx="5" fill="#ebedf0"/>
-<g clip-path="url(#bar)"><rect x="30" y="52" width="657.01" height="10" fill="#3178c6"/><rect x="687.01" y="52" width="39.87" height="10" fill="#b07219"/><rect x="726.88" y="52" width="34.1" height="10" fill="#3572A5"/><rect x="760.98" y="52" width="12.73" height="10" fill="#7355dd"/><rect x="773.71" y="52" width="12.34" height="10" fill="#e34c26"/><rect x="786.05" y="52" width="11.82" height="10" fill="#663399"/><rect x="797.87" y="52" width="12.13" height="10" fill="#656d76"/></g>
+<g clip-path="url(#bar)"><rect x="30" y="52" width="656.34" height="10" fill="#3178c6"/><rect x="686.34" y="52" width="39.59" height="10" fill="#b07219"/><rect x="725.93" y="52" width="34.29" height="10" fill="#3572A5"/><rect x="760.22" y="52" width="12.8" height="10" fill="#663399"/><rect x="773.02" y="52" width="12.64" height="10" fill="#7355dd"/><rect x="785.66" y="52" width="12.3" height="10" fill="#e34c26"/><rect x="797.96" y="52" width="12.04" height="10" fill="#656d76"/></g>
 <g class="f" style="animation-delay:0.3s"><circle cx="35" cy="88" r="5" fill="#3178c6"/><text x="48" y="92" font-size="12" fill="#1f2328">TypeScript <tspan fill="#656d76">84%</tspan></text></g>
 <g class="f" style="animation-delay:0.38s"><circle cx="230" cy="88" r="5" fill="#b07219"/><text x="243" y="92" font-size="12" fill="#1f2328">Java <tspan fill="#656d76">5.1%</tspan></text></g>
 <g class="f" style="animation-delay:0.46s"><circle cx="425" cy="88" r="5" fill="#3572A5"/><text x="438" y="92" font-size="12" fill="#1f2328">Python <tspan fill="#656d76">4.4%</tspan></text></g>
-<g class="f" style="animation-delay:0.54s"><circle cx="620" cy="88" r="5" fill="#7355dd"/><text x="633" y="92" font-size="12" fill="#1f2328">C# <tspan fill="#656d76">1.6%</tspan></text></g>
-<g class="f" style="animation-delay:0.62s"><circle cx="35" cy="114" r="5" fill="#e34c26"/><text x="48" y="118" font-size="12" fill="#1f2328">HTML <tspan fill="#656d76">1.6%</tspan></text></g>
-<g class="f" style="animation-delay:0.7s"><circle cx="230" cy="114" r="5" fill="#663399"/><text x="243" y="118" font-size="12" fill="#1f2328">CSS <tspan fill="#656d76">1.5%</tspan></text></g>
-<g class="f" style="animation-delay:0.78s"><circle cx="425" cy="114" r="5" fill="#656d76"/><text x="438" y="118" font-size="12" fill="#1f2328">Other <tspan fill="#656d76">1.6%</tspan></text></g>
+<g class="f" style="animation-delay:0.54s"><circle cx="620" cy="88" r="5" fill="#663399"/><text x="633" y="92" font-size="12" fill="#1f2328">CSS <tspan fill="#656d76">1.6%</tspan></text></g>
+<g class="f" style="animation-delay:0.62s"><circle cx="35" cy="114" r="5" fill="#7355dd"/><text x="48" y="118" font-size="12" fill="#1f2328">C# <tspan fill="#656d76">1.6%</tspan></text></g>
+<g class="f" style="animation-delay:0.7s"><circle cx="230" cy="114" r="5" fill="#e34c26"/><text x="243" y="118" font-size="12" fill="#1f2328">HTML <tspan fill="#656d76">1.6%</tspan></text></g>
+<g class="f" style="animation-delay:0.78s"><circle cx="425" cy="114" r="5" fill="#656d76"/><text x="438" y="118" font-size="12" fill="#1f2328">Other <tspan fill="#656d76">1.5%</tspan></text></g>
 </svg>
